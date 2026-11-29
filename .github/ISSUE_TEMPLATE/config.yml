@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Horlabrainmoore/thirdweb-auth-next/security/advisories/new
+    about: Report a security issue privately. Do not open a public issue or include credentials.
+  - name: thirdweb documentation
+    url: https://portal.thirdweb.com/
+    about: Check the official thirdweb documentation for SDK and service guidance.
