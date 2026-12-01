@@ -1,22 +1,32 @@
 {
-	"name": "thirdweb-auth-next",
-	"version": "0.1.0",
-	"private": true,
-	"scripts": {
-		"dev": "next dev --turbo",
-		"build": "next build",
-		"start": "next start",
-		"lint": "next lint"
-	},
-	"dependencies": {
-		"next": "^15",
-		"react": "^19",
-		"react-dom": "^19",
-		"thirdweb": "^5"
-	},
-	"devDependencies": {
-		"@types/node": "22.13.12",
-		"@types/react": "^19",
-		"typescript": "^5.8.2"
-	}
+  "name": "thirdweb-auth-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "check:env": "node scripts/check-env.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "^2.0.297",
+    "@supabase/supabase-js": "^2.120.0",
+    "@thirdweb-dev/ai-sdk-provider": "^0.1.4",
+    "@x402/core": "2.32.0",
+    "@x402/evm": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "@x402/svm": "^2.32.0",
+    "ai": "^5.0.294",
+    "next": "^15.2.8",
+    "react": "^19",
+    "react-dom": "^19",
+    "thirdweb": "^5.122.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.12",
+    "@types/react": "^19",
+    "typescript": "^5.8.2"
+  }
 }

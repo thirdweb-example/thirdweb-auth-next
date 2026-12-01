@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible problem with this project.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, search for existing reports. **Never include API keys, private keys, seed phrases, access tokens, or real user data.**
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+      placeholder: A clear description of the unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, action, and safe example values needed to reproduce it.
+      placeholder: |
+        1. Visit ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Commit SHA or release tag, if known.
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime versions
+      description: Node.js version, package manager, and browser if relevant.
+      placeholder: Node 20, pnpm 10, Chrome latest
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove secrets, tokens, wallet addresses tied to real users, and other private data before posting.
+      render: text
